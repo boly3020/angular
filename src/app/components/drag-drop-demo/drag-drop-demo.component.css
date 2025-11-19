@@ -1,0 +1,154 @@
+.demo-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  color: #7f8c8d;
+  margin-bottom: 2rem;
+  font-size: 0.9rem;
+}
+
+.drag-drop-area {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.list-container {
+  flex: 1;
+  max-width: 400px;
+}
+
+.list-container h2 {
+  font-size: 1.2rem;
+  color: #34495e;
+  margin-bottom: 1rem;
+}
+
+.drop-zone {
+  min-height: 400px;
+  background: #f8f9fa;
+  border: 2px dashed #dee2e6;
+  border-radius: 8px;
+  padding: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Drop zone states */
+.drop-zone.drop-over {
+  border-color: #4ECDC4;
+  background: #e8f8f7;
+}
+
+.drop-zone.drop-allowed {
+  border-color: #4ECDC4;
+  background: #d4f1ed;
+}
+
+.drop-zone.drop-not-allowed {
+  border-color: #e74c3c;
+  background: #fce8e6;
+}
+
+.drag-item {
+  background: #3498db;
+  color: white;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.drag-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.drag-item.dragging {
+  opacity: 0.5;
+  transform: scale(0.95);
+}
+
+.drag-handle {
+  font-size: 1.2rem;
+  cursor: grab;
+  opacity: 0.7;
+}
+
+.drag-item:active .drag-handle {
+  cursor: grabbing;
+}
+
+.item-name {
+  flex: 1;
+  font-weight: 500;
+}
+
+.empty-message {
+  text-align: center;
+  color: #95a5a6;
+  padding: 3rem 1rem;
+  font-style: italic;
+}
+
+.arrow {
+  font-size: 3rem;
+  color: #bdc3c7;
+  align-self: center;
+  margin-top: 3rem;
+}
+
+.info-box {
+  background: #ecf0f1;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+.info-box h3 {
+  margin-top: 0;
+  color: #2c3e50;
+}
+
+.info-box ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.info-box li {
+  margin-bottom: 0.5rem;
+  color: #34495e;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .drag-drop-area {
+    flex-direction: column;
+  }
+
+  .arrow {
+    transform: rotate(90deg);
+    margin: 1rem 0;
+  }
+
+  .list-container {
+    max-width: 100%;
+  }
+}
